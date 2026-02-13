@@ -1,0 +1,26 @@
+[project]
+name = "annalect-interview"
+version = "0.1.0"
+description = "Marketing data CLI chatbot for Annalect technical assessment"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic-ai-slim[openrouter]>=1.56.0",
+    "pydantic-ai>=1.56.0",
+    "python-dotenv>=1.2.1",
+    "rich>=14.3.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "ruff>=0.15.0",
+]
+
+[project.scripts]
+chat = "src.cli:main"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"]

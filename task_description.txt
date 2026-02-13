@@ -1,0 +1,18 @@
+Build a small Python chatbot that answers natural-language questions about a marketing performance dataset (marketing_data.csv).
+
+### What to build
+- CLI app that runs a chat loop or Jupyter notebook with the same functionality
+
+It should support question followups (e.g., “Same but last quarter”).
+
+### Example questions it should handle
+1) “Total revenue in 2024?”  
+2) “Top 5 campaign names by revenue last quarter.”  
+3) “Revenue and cost trend by month.”  
+4) “Which media categories had the highest profit in Q2 2023?”  
+5) Follow-up: “Now only for Product = X”
+
+### Deliverables
+- Repo or zip containing source
+
+Keep it simple, no UI needed.
