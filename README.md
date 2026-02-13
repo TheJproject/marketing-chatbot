@@ -23,7 +23,7 @@ cp .env.example .env
 
 ```
 OPENROUTER_API_KEY=sk-or-v1-your-key-here
-OPENROUTER_MODEL=anthropic/claude-sonnet-4-5
+OPENROUTER_MODEL=minimax/minimax-m2.5
 ```
 
 Any model available on [OpenRouter](https://openrouter.ai/models) works.

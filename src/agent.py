@@ -22,7 +22,7 @@ _schema_summary = get_schema_summary(_db_conn)
 _provider = OpenRouterProvider(api_key=os.environ.get("OPENROUTER_API_KEY", ""))
 
 model = OpenRouterModel(
-    os.environ.get("OPENROUTER_MODEL", "anthropic/claude-sonnet-4-5"),
+    os.environ.get("OPENROUTER_MODEL", "minimax/minimax-m2.5"),
     provider=_provider,
 )
 
